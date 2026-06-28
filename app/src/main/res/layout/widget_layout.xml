@@ -1,0 +1,53 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_bg">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VERSE OF THE DAY"
+        android:textColor="#D4AF37"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Arabic -->
+    <TextView
+        android:id="@+id/widgetVerse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Translation label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TRANSLATION"
+        android:textColor="#D4AF37"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp"/>
+
+    <!-- English -->
+    <TextView
+        android:id="@+id/widgetTranslation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#DDFFFFFF"
+        android:textSize="14sp"
+        android:layout_marginTop="6dp"/>
+
+    <!-- Surah -->
+    <TextView
+        android:id="@+id/widgetReference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#D4AF37"
+        android:textSize="14sp"
+        android:layout_marginTop="14dp"/>
+
+</LinearLayout>
